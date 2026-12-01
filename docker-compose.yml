@@ -25,8 +25,12 @@ services:
       DB_NAME: olist_dw
       DB_USER: olist
       DB_PASSWORD: olist
-      PYTHONPATH: /opt/airflow/project
+      PYTHONPATH: /opt/airflow/project/src
+      _PIP_ADDITIONAL_REQUIREMENTS: python-dotenv
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__WEBSERVER__WEB_SERVER_MASTER_TIMEOUT: "300"
+      AIRFLOW__WEBSERVER__WORKERS: "2"
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://olist:olist@postgres:5432/airflow
     ports:
       - "8080:8080"
     volumes:
