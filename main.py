@@ -14,6 +14,7 @@ from olist_etl.db import init_db
 from olist_etl.logger import get_logger
 from olist_etl.silver import load_silver
 from olist_etl.gold import load_gold       
+from olist_etl.data_quality_checks import run_dq_checks
 
 log = get_logger("main")
 
@@ -22,7 +23,8 @@ COMMANDS = {
     "bronze": [load_bronze],
     "silver": [load_silver],
     "gold": [load_gold],
-    "all": [load_bronze, load_silver,load_gold],
+    "dq": [run_dq_checks],
+    "all": [load_bronze, load_silver, load_gold, run_dq_checks],
 }
 
 
