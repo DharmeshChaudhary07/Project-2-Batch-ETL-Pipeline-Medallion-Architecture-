@@ -157,7 +157,7 @@ Project_1/
 
 ## Airflow DAG
 
-![Airflow DAG graph view](/Users/dharmeshchaudhary/Material/Data_Engineering/Project_1/docs/airflow_UI.png)
+![Airflow DAG graph view](/docs/airflow_UI.png)
 
 ## Tech stack
 
